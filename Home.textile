@@ -1,5 +1,48 @@
 Welcome to the phenny_osu wiki!
 
-The official wiki has been moved to: <a href="http://opensource.cse.ohio-state.edu/~yanovich/wiki/">Phenny_OSU's Wiki</a>
-
 <a href="http://opensource.osu.edu/~yanovich/create.php">Want to create a module of your own for phenny?</a>
+
+Features
+
+These are the ones from the original project by Sean B. Palmer.
+
+    * .beats - Returns the current internet time
+    * .bytes <str> - Return the byte representation of <str>.
+    * .char <seq> - Get info about a sequence.
+    * .u <regexp> - Search for a particular Unicode codepoint.
+    * .ety <word> - Return a word's etymology.
+    * .g <query> - Google for <query> and return the top result.
+    * .calc <query> - Return the Frink calc for <query>.
+    * .gc <query> - Return the Googlecount for <query>.
+    * .head <URI> - Perform an HTTP HEAD on URI.
+    * phenny: "<phrase>"? - Translate <phrase>
+    * tell <nick> <blargh> - I'll remind nick about blargh.
+    * .seen <nick> - Reports when <nick> was last seen.
+    * .t [ <timezone> ] - Returns the current time
+    * .tock - Return the time from the USNO Master Clock.
+    * .val <URI> - Validate <URI> using validator.w3.org.
+    * .dict <word> - Returns the definition of <word>.
+    * .weather <ICAO> - Show the weather at airport with the code <ICAO>.
+    * .wik <term> - Except information about <term> from Wikipedia.
+
+Added by this project.
+    * .uno - Start a game of uno. More commands and how to play included in the source.
+    * .ask - Ask phenny a yes or no question, and she'll respond randomly with yes or no. Also if you give her a list of items separated by ' or ' she'll randomly choose one of them.
+    * s/misspelled word/correctly spelled word - Phenny will help say what you meant to say.
+    * .addpoint <nick> - Give a point to a user. 
+    * .rmpoint <nick> - Remove a point for a given user.
+    * .scores - Show the scores phenny currently has a record of.
+    * .q - Randomly displays a quote.
+    * .why - Randomly display a sentence that tries to explain 'why'. 
+    * .xkcd - Randomly generates a valid URL for an xkcd item.
+
+ai.py, resp.py, and twit.py are a bit more involved because they don't specifically have a "command" that triggers them. 
+
+ai.py - This is the "artificial intelligence module." This module tries to provide some interaction with phenny. If you want a bot that only responds when spoken to, you might want to disable this module or just delete it.
+
+resp.py - This is the "phenny response module." This module has the most annoying features that use to be included in ai.py. As above, if you want a bot that only responds when spoken to, you might want to disable this module or just delete it.
+
+twit.py - This module interfaces with Twitter. For this module to work you need to have a Twitter API key and username. You can enter these items in the .phenny/default.py file. 
+    * .twitinfo <user> - Looks up profile information for this user.
+    * .tweet <message> - Posts this message to the given twitter account.
+    * .twit <user> - Provide the most recent tweet from the user.
