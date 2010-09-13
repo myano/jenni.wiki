@@ -1,3 +1,5 @@
 Welcome to the phenny_osu wiki!
 
 The official wiki has been moved to: <a href="http://opensource.cse.ohio-state.edu/~yanovich/wiki/">Phenny_OSU's Wiki</a>
+
+<a href="http://opensource.osu.edu/~yanovich/create.php">Want to create a module of your own for phenny?</a>
