@@ -1,0 +1,1 @@
+Welcome to the phenny_osu wiki!
