@@ -2,7 +2,7 @@ Welcome to the phenny_osu wiki!
 
 <a href="http://opensource.osu.edu/~yanovich/create.php">Want to create a module of your own for phenny?</a>
 
-Features
+<font size="+3">Features</font>
 
 These are the ones from the original project by Sean B. Palmer.
 
@@ -36,13 +36,15 @@ Added by this project.
     * .why - Randomly display a sentence that tries to explain 'why'. 
     * .xkcd - Randomly generates a valid URL for an xkcd item.
 
-ai.py, resp.py, and twit.py are a bit more involved because they don't specifically have a "command" that triggers them. 
+<b>ai.py</b>, <b>resp.py</b>, <b>school.py</b>, and <b>twit.py</b>, are a bit more involved because they don't specifically have a "command" that triggers them. 
 
-ai.py - This is the "artificial intelligence module." This module tries to provide some interaction with phenny. If you want a bot that only responds when spoken to, you might want to disable this module or just delete it.
+<b>ai.py</b> - This is the "artificial intelligence module." This module tries to provide some interaction with phenny. If you want a bot that only responds when spoken to, you might want to disable this module or just delete it.
 
-resp.py - This is the "phenny response module." This module has the most annoying features that use to be included in ai.py. As above, if you want a bot that only responds when spoken to, you might want to disable this module or just delete it.
+<b>resp.py</b> - This is the "phenny response module." This module has the most annoying features that use to be included in ai.py. As above, if you want a bot that only responds when spoken to, you might want to disable this module or just delete it.
 
-twit.py - This module interfaces with Twitter. For this module to work you need to have a Twitter API key and username. You can enter these items in the .phenny/default.py file. 
+<b>school.py</b> - This feature parses schedulizer.com for classes schedule. To utilize this feature use the command .school. However, at the moment it does not work.
+
+<b>twit.py</b> - This module interfaces with Twitter. For this module to work you need to have a Twitter API key and username. You can enter these items in the .phenny/default.py file. 
     * .twitinfo <user> - Looks up profile information for this user.
     * .tweet <message> - Posts this message to the given twitter account.
     * .twit <user> - Provide the most recent tweet from the user.
