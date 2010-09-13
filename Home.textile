@@ -2,7 +2,7 @@ Welcome to the phenny_osu wiki!
 
 <a href="http://opensource.osu.edu/~yanovich/create.php">Want to create a module of your own for phenny?</a>
 
-<font size="+3">Features</font>
+<font size="+2">Features</font>
 
 These are the ones from the original project by Sean B. Palmer.
 
@@ -48,3 +48,13 @@ Added by this project.
     * .twitinfo <user> - Looks up profile information for this user.
     * .tweet <message> - Posts this message to the given twitter account.
     * .twit <user> - Provide the most recent tweet from the user.
+
+<font size="+2">Security</font>
+
+If you give phenny OP status she can moderate the channel as far as giving people voice and op status. As of the current set up only the admin listed in phenny can give OP status to other people. These features were created by Alek Rollyson from the Open Source Club.
+
+* .voiceme - Gives the user + voice
+* .devoiceme - Removes voice for current user.
+* .voice <user> - Gives "user" voice (only used for admin).
+* .opme - Gives OP status to who requests it. (only works for admin).
+* .op <user> - Gives OP status to "user". (only works for admin).
