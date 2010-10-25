@@ -20,3 +20,23 @@ When a player is out of cards, he gets points for cards left in the opponent's h
 * Skip = 20 points
 * Wild = 50 points
 Wild Draw 4 = 50 points
+
+## Syntax
+* `.uno` - to start a game
+* `join` - to join a game
+* `.play <first letter of the colour> <face value of the card>` - plays a card (note: .p can be used instead of .play)
+* `.draw` or `.d` - draws a card
+* `.pass` or `.pa` - passes
+* `.unostop` - stops the current game, note only the person who started the game can do this.
+
+## Examples
+
+.play wd4 b - plays a wild draw four from your hand, skips the next person and makes the colour blue. So the next card that is played must be blue or either a wild-card
+
+.play b 9 - plays a blue 9
+
+.play r s - plays a red skip
+
+.play g r - plays a green reverse
+
+.play w g - plays a wildcard and makes the new colour green
