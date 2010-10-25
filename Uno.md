@@ -31,12 +31,12 @@ Wild Draw 4 = 50 points
 
 ## Examples
 
-.play wd4 b - plays a wild draw four from your hand, skips the next person and makes the colour blue. So the next card that is played must be blue or either a wild-card
+`.play wd4 b` - plays a wild draw four from your hand, skips the next person and makes the colour blue. So the next card that is played must be blue or either a wild-card
 
-.play b 9 - plays a blue 9
+`.play b 9` - plays a blue 9
 
-.play r s - plays a red skip
+`.play r s` - plays a red skip
 
-.play g r - plays a green reverse
+`.play g r` - plays a green reverse
 
-.play w g - plays a wildcard and makes the new colour green
+`.play w g` - plays a wildcard and makes the new colour green
