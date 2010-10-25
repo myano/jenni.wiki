@@ -1,8 +1,8 @@
-h2. UNO IN A NUTSHELL
+## UNO IN A NUTSHELL
 
 Each player is dealt 7 cards with the remaining ones placed face down (virtually) to form a DRAW pile. The top card of the DRAW file is (virtually) turned over to begin a DISCARD pile. The first player has to match the card in the DISCARD pile either by number, colour, or word. For example, if the card is a blue 3, a player must throw down a blue card or any colour 3. Or the player can throw down a Wild Card. If the player doesn't have anything to match, they must draw a card from the DRAW pile. If they can play what is drawn, great. Otherwise, play moves to the next person (pass). 
 
-h2. WHAT WORD CARDS MEAN
+## WHAT WORD CARDS MEAN
 Draw Two Cards [D2] - When this card is played, the next person to play must draw 2 cards and forfeit his turn.
 Reverse Card [R] - Simply reverse direction of play. Play left becomes play right, and vice versa.
 Skip Card [S]- The next player to play loses his turn and is "skipped." Mighty clever.
