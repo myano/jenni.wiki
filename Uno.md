@@ -10,3 +10,13 @@ Each player is dealt 7 cards with the remaining ones placed face down (virtually
 * Wild Draw Four Card [WD4] - This is the best, meanest, most sneaky card to have. Not only does the player get to call the next colour played, but the next player has to pick 4 cards and forfeit his turn. There is a hitch, however (of course): you can only play this card when you don't have a card in your hand that matches the colour of the card previously played.
 
 Note: A player may have a matching number or word card of a different colour in his hand and plays his "Wild Draw Four" card.
+
+## SCORING
+When a player is out of cards, he gets points for cards left in the opponent's hands as follows:
+
+* All cards through 9 Face value
+* Draw 2 = 20 points
+* Reverse = 20 points
+* Skip = 20 points
+* Wild = 50 points
+Wild Draw 4 = 50 points
