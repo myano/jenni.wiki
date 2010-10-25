@@ -8,4 +8,5 @@ Each player is dealt 7 cards with the remaining ones placed face down (virtually
 * Skip Card [S]- The next player to play loses his turn and is "skipped." Mighty clever.
 * Wild Card [W]- This card can be played on any card. The person playing the card calls any colour to continue play, including the one presently being played if desired. A Wild card can be played even if the player has another playable card in his hand.
 * Wild Draw Four Card [WD4] - This is the best, meanest, most sneaky card to have. Not only does the player get to call the next colour played, but the next player has to pick 4 cards and forfeit his turn. There is a hitch, however (of course): you can only play this card when you don't have a card in your hand that matches the colour of the card previously played.
+
 Note: A player may have a matching number or word card of a different colour in his hand and plays his "Wild Draw Four" card.
