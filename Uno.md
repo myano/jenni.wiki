@@ -1,6 +1,6 @@
 ## Uno in a Nutshell
 
-Each player is dealt 7 cards with the remaining ones placed face down (virtually) to form a DRAW pile. The top card of the DRAW file is (virtually) turned over to begin a DISCARD pile. The first player has to match the card in the DISCARD pile either by number, colour, or word. For example, if the card is a blue 3, a player must throw down a blue card or any colour 3. Or the player can throw down a Wild Card. If the player doesn't have anything to match, they must draw a card from the DRAW pile. If they can play what is drawn, great. Otherwise, play moves to the next person (pass). 
+Each player is dealt 7 cards with the remaining ones placed face down (virtually) to form a DRAW pile. The top card of the DRAW pile is (virtually) turned over to begin a DISCARD pile. The first player has to match the card in the DISCARD pile either by number, colour, or word. For example, if the card is a blue 3, a player must throw down a blue card or any colour 3. Or the player can throw down a Wild Card. If the player doesn't have anything to match, they must draw a card from the DRAW pile. If they can play what is drawn, great. Otherwise, play moves to the next person (pass). 
 
 ## What Word Cards Mean
 * Draw Two Cards **[D2]** - When this card is played, the next person to play must draw 2 cards and forfeit his turn.
@@ -33,13 +33,13 @@ Wild Draw 4 = 50 points
 
 `.play wd4 b` - plays a wild draw four from your hand, skips the next person and makes the colour blue. So the next card that is played must be blue or either a wild-card
 
-`.play b 9` - plays a blue 9
+`.play b 9` or `.p b 9` - plays a blue 9
 
-`.play r s` - plays a red skip
+`.play r s` or `.p r s` - plays a red skip
 
-`.play g r` - plays a green reverse
+`.play g r` or `.p g r` - plays a green reverse
 
-`.play w g` - plays a wildcard and makes the new colour green
+`.play w g` or `.p w g` - plays a wildcard and makes the new colour green
 
 `.unotop10` - displays the top10 in the rankings. This will be sent via PM during games, and to the channel not during games. (if command is issued in the channel. note: if you send the command via PM it will respond via PM)
 
