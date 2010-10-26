@@ -41,6 +41,10 @@ Wild Draw 4 = 50 points
 
 `.play w g` - plays a wildcard and makes the new colour green
 
+`.unotop10` - displays the top10 in the rankings. This will be sent via PM during games, and to the channel not during games. (if command is issued in the channel. note: if you send the command via PM it will respond via PM)
+
+`.unotopall` - displays the rankings of everyone who has ever played at least one game. This will only respond via PM.
+
 ## Object of the game
 
 To be the first person to discard all of their cards.
