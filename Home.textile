@@ -2,6 +2,8 @@ Welcome to the phenny_osu wiki!
 
 <a href="http://opensource.osu.edu/~yanovich/create.php">Want to create a module of your own for phenny?</a>
 
+<a href="http://github.com/myano/phenny_osu/wiki/Uno">phenny_osu uno help</a>
+
 <font size="+2">Features</font>
 
 These are the ones from the original project by Sean B. Palmer.
