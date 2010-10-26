@@ -14,7 +14,7 @@ Note: A player may have a matching number or word card of a different colour in 
 ## Scoring
 When a player is out of cards, he gets points for cards left in the opponent's hands as follows:
 
-* All cards through 9 Face value
+* All cards through 9 = Face value (ie: 9 is 9 points)
 * Draw 2 = 20 points
 * Reverse = 20 points
 * Skip = 20 points
