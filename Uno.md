@@ -19,7 +19,7 @@ When a player is out of cards, he gets points for cards left in the opponent's h
 * Reverse = 20 points
 * Skip = 20 points
 * Wild = 50 points
-Wild Draw 4 = 50 points
+* Wild Draw 4 = 50 points
 
 ## Syntax
 * `.uno` - to start a game
