@@ -32,6 +32,8 @@ When a player is out of cards, he gets points for cards left in the opponent's h
 * `.stats ppg` - shows top 10 people based on percent win.
 * `.stats <nick>` - shows the current ranking of the given user (based on points per game) and their statistics
 
+You will receive your cards via a NOTICE, which is private. Only you can see your cards, even if your client shows NOTICES in the same buffer as the channel.
+
 ## Examples
 
 `.play wd4 b` - plays a wild draw four from your hand, skips the next person and makes the colour blue. So the next card that is played must be blue or either a wild-card
