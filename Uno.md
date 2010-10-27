@@ -28,9 +28,10 @@ When a player is out of cards, he gets points for cards left in the opponent's h
 * `.draw` or `.d` - draws a card
 * `.pass` or `.pa` - passes
 * `.unostop` - stops the current game, note only the person who started the game can do this.
-* `.stats` - shows the top 10 people based on points per game.
-* `.stats ppg` - shows top 10 people based on percent win.
-* `.stats <nick>` - shows the current ranking of the given user (based on points per game) and their statistics
+* `.unostats pw 10` - Shows the top 10 users ranked based on percent-wins (note you can pick a different number than 10)
+* `.unostats ppg 10` - Shows the top 10 users ranked based on points per game (note you can pick a different number than 10)
+* `.unostats pw nick` - Show the current statistics with ranking based on percent-win.
+* `.unostats ppg nick` - Show the current statistics with ranking based on points per game.
 
 You will receive your cards via a NOTICE, which is private. Only you can see your cards, even if your client shows NOTICES in the same buffer as the channel.
 
