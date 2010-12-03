@@ -27,6 +27,8 @@ When a player is out of cards, he gets points for cards left in the opponent's h
 * `.play <first letter of the colour> <face value of the card>` - plays a card (note: .p can be used instead of .play)
 * `.draw` or `.d` - draws a card
 * `.pass` or `.pa` - passes
+* `.pce-on` - turns on listing for colours in private
+* `.pce-off` - turns off listing for colours in private
 * `.unostop` - stops the current game, note only the person who started the game can do this.
 * `.unostats pw 10` - Shows the top 10 users ranked based on percent-wins (note you can pick a different number than 10)
 * `.unostats ppg 10` - Shows the top 10 users ranked based on points per game (note you can pick a different number than 10)
