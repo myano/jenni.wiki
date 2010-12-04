@@ -1,6 +1,6 @@
 Welcome to the jenney wiki!
 
-<a href="http://opensource.osu.edu/~yanovich/create.php">Want to create a module of your own for phenny?</a>
+<a href="https://github.com/myano/jenney/wiki/How-to-create-a-phenny-module">Want to create a module of your own for phenny?</a>
 
 <a href="http://github.com/myano/jenney/wiki/Uno">jenney uno help</a>
 
