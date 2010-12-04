@@ -20,14 +20,13 @@ I) BASICS
 
 II) HOW TO GET STARTED
 
-        Before you can get started you need to have a fork of phenny on your co_
-        mptuer. You can obtain a copy of phenny at http://inamidst.com/phenny/
-        You can also obtain a different fork (if you wish) from The Ohio State 
-        University Open Source Club: http://opensource.cse.ohio-state.edu/git/
+        Before you can get started you need to have a fork of phenny on your comptuer. 
+        You can obtain a copy of phenny at http://inamidst.com/phenny/ You can also 
+        obtain a different fork (if you wish) from Github: https://github.com/myano/jenney/
 
-        Regardless of which fork you have you can create modules for either or. 
-        I won't go through the instructions of installing phenny since those are
-        already included in both phenny packages.
+        Regardless of which fork you have you can create modules for either or. I won't 
+        go through the instructions of installing phenny since those are already included 
+        in both phenny packages.
 
         Also I'm assuming you now the complete basics about Phenny, (ie: what 
         language she is written in; how to set her up; how to config her, etc.)
@@ -54,8 +53,8 @@ III) CREATE A MODULE
         NOTICE: When you reload a module in the chat room or via private message
         you do NOT specify the extension.
 
-        FOLLOW ALONG: Now go create a "hello_world.py" file in your modules fol_
-        der and then reload it in your chat room. If it were successful you will
+        FOLLOW ALONG: Now go create a "hello_world.py" file in your modules
+        folder and then reload it in your chat room. If it were successful you will
         see a message along these lines:
 
                 nick: module 'hello_world.py' from '/home/nick/phenny/modules/h
@@ -67,8 +66,8 @@ III) CREATE A MODULE
         irc nick that you are using to administer phenny.
 
         NOTE: You can use anything that is included in your current library of 
-        Python that is locally installed on the computer in which you are runni_
-        ng phenny. Which means you can use modules, such as MATH, PICKLE, 
+        Python that is locally installed on the computer in which you are running
+        phenny. Which means you can use modules, such as MATH, PICKLE, 
         SQLITE3, etc.. if they are normally available locally in your Python 
         PATH directories.
 
@@ -88,8 +87,8 @@ IV) FUNCTIONS IN A MODULE
         names descriptive and short so if you share your code it will be easy to
         understand by fellow programmers. 
 
-        Also "myvar1" and "myvar2" are the incoming variables into this functio_
-        n. However, for most of the functions you'll be creating with phenny it
+        Also "myvar1" and "myvar2" are the incoming variables into this function.
+        However, for most of the functions you'll be creating with phenny it
         will look like this:
 
                 def helloworld(phenny, input):
@@ -97,8 +96,8 @@ IV) FUNCTIONS IN A MODULE
         Here you need to always (unless you know what you are doing) include
         "phenny" and "input." "phenny" brings into scope the variables and 
         accessor you'll need in order for phenny to do what you want her to do.
-        The "input" variable is what listens and brings into scope certain vari_
-        ables that are usually used to trigger the function. You'll see in the
+        The "input" variable is what listens and brings into scope certain variables
+        that are usually used to trigger the function. You'll see in the
         next section on how to 'trigger' a function. I'll also show an example
         of a working module you can use to test.
 
@@ -119,8 +118,8 @@ V) COMMANDS, RULES, AND PRIORITIES (OH MY!)
 
         If you saved the above code into a hello_world.py file in your modules
         directory of phenny and then loaded as I mentioned above then why type
-        .hello in the chat room she is currently sitting in your phenny bot sho_
-        uld she should say "Hello world!" in the chat room.
+        .hello in the chat room she is currently sitting in your phenny bot should
+        she should say "Hello world!" in the chat room.
 
         The first important thing (and new thing) is the phenny.say command.
         'phenny.say' will basically take any string or python variable that can
@@ -144,13 +143,13 @@ V) COMMANDS, RULES, AND PRIORITIES (OH MY!)
         when a bunch of things are going on. This is really handy when she is
         being used by several different people at the same time. Basically
         inside phenny's guts she runs all commands in the following order based
-        on priority. High, Medium, then low. All high commands will execute bef_
-        ore all medium commands, and all medium commands will execute before all
+        on priority. High, Medium, then low. All high commands will execute before
+        all medium commands, and all medium commands will execute before all
         low commands. But this order is only done when there are commands being
         requested to be executed. Unless you build a function that is of utmost
         importance to the operation of phenny, you'll most likely want to give
-        the function a medium priority. If you are doing something really obscu_
-        re then you can get away with a low priority. 
+        the function a medium priority. If you are doing something really obscure
+        then you can get away with a low priority. 
 
         RULES
         I've saved the best for last! 
@@ -165,16 +164,16 @@ V) COMMANDS, RULES, AND PRIORITIES (OH MY!)
         A key concept to remember is that you never want to have a function have
         both a "command" and a "rule" defined because there could be an example
         where a certain phrase someone enters could trigger the function twice
-        so your output or even data you may be manipulating may be done more ti_
-        mes than you want it to be done.
+        so your output or even data you may be manipulating may be done more times
+        than you want it to be done.
 
-        The most powerful way to use rules are to use them in the form of regul_
-        ar expressions. Using regular expressions you actually have more power
+        The most powerful way to use rules are to use them in the form of regular
+        expressions. Using regular expressions you actually have more power
         of what "types" of things you are looking for in each line in the room.
-        For every message in a chat room on irc that is sent that line is check_
-        ed against your rule. If your rule would apply to a line, then your fun_
-        ction is called, but if your rule doesn't match a line in a room it sil_
-        ently fails. (There is no error message displayed, your function simply
+        For every message in a chat room on irc that is sent that line is checked
+        against your rule. If your rule would apply to a line, then your function
+        is called, but if your rule doesn't match a line in a room it silently
+        fails. (There is no error message displayed, your function simply
         does not execute.)
 
         Here is a great example of a "rule" in action.
@@ -228,8 +227,8 @@ V) COMMANDS, RULES, AND PRIORITIES (OH MY!)
 
 VI) DOCUMENTING YOUR MODULE
 
-        This is probably the most important part of creating a module. This all_
-        ows you to make your module easy to understand to other people and it
+        This is probably the most important part of creating a module. This allows
+        you to make your module easy to understand to other people and it
         also allows you to create examples for other people to see how to use
         your modules in the chat room!
 
@@ -254,10 +253,10 @@ VI) DOCUMENTING YOUR MODULE
         The second line right after the three double quotes, represents the name
         of the file and a brief title of the file. Then the next line identifies
         the copyright, if you choose to have one, then your name and possibly a
-        url to your site. The fourth line represents the type of license you wo_
-        uld like to license your module as. Phenny, as a whole, is licensed und_
-        er the Eiffel Forum License 2. After reading up on it I prefer to licen_
-        se my own modules under this. You make choose any license you would like
+        url to your site. The fourth line represents the type of license you would
+        like to license your module as. Phenny, as a whole, is licensed under
+        the Eiffel Forum License 2. After reading up on it I prefer to license
+        my own modules under this. You make choose any license you would like
         for the modules that you create.
 
         Then the final line before the last three double quotes, is a URL to the
@@ -268,10 +267,10 @@ VI) DOCUMENTING YOUR MODULE
 
         DOCUMENTING YOUR FUNCTIONS
 
-        This part is in my opinion very important, especially if you have sever_
-        al functions in your module file. You should add a doctype to your main
-        function. To do this you simply go to the line right below the declarat_
-        ion of your function and using three double quotes ( """ ) type in a
+        This part is in my opinion very important, especially if you have several
+        functions in your module file. You should add a doctype to your main
+        function. To do this you simply go to the line right below the declaration
+        of your function and using three double quotes ( """ ) type in a
         brief description of what this function does. 
 
         For example:
@@ -302,8 +301,8 @@ VI) DOCUMENTING YOUR MODULE
         following lines of code. This is a small python hack, if you will, that
         prevents some weird things from happening if you tried to run the module
         directly inside of python and not inside phenny. I won't get into the
-        specifics as they can get really confusing if you don't completely unde_
-        rstand Python.
+        specifics as they can get really confusing if you don't completely understand
+        Python.
 
                 if __name__ == _main_:
                         print __doc__.strip()
@@ -339,8 +338,8 @@ VII) BUILT-IN FUNCTIONS, CONSTANTS, AND VARIABLES
                 variable unknown.
 
         input.nick
-                contains the nick of the person that sent a message that trigge_
-                red the function.
+                contains the nick of the person that sent a message that triggered
+                the function.
 
         input.sender
                 contains a string of what the channel a message was sent from
