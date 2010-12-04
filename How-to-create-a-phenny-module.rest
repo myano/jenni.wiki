@@ -1,8 +1,7 @@
 This file was created by Michael S. Yanovich from The Ohio State University Open
-Source Club http://opensource.cse.ohio-state.edu/~yanovich/
+Source Club https://github.com/myano/jenney/wiki/How-to-create-a-phenny-module
 
-Revision 0.7 created 2010 February 24
-Last Modified: 2010 May 4
+Originally created 2010 February 24
 
 I) BASICS
 
