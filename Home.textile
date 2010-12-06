@@ -42,16 +42,9 @@ Added by this project.
 
 <b>ai.py</b> - This is the "artificial intelligence module." This module tries to provide some interaction with phenny. If you want a bot that only responds when spoken to, you might want to disable this module or just delete it.
 
-<b>github.py</b> - This module posts to github's issues for phenny_osu's project. If someone suggests a feature it automatically posts it here.
-
 <b>resp.py</b> - This is the "phenny response module." This module has the most annoying features that use to be included in ai.py. As above, if you want a bot that only responds when spoken to, you might want to disable this module or just delete it.
 
-<b>school.py</b> - This feature parses schedulizer.com for classes schedule. To utilize this feature use the command .school. However, at the moment it does not work.
-
-<b>twit.py</b> - This module interfaces with Twitter. For this module to work you need to have a Twitter API key and username. You can enter these items in the .phenny/default.py file. 
-    * .twitinfo <user> - Looks up profile information for this user.
-    * .tweet <message> - Posts this message to the given twitter account.
-    * .twit <user> - Provide the most recent tweet from the user.
+<b>school.py</b> - This feature parses schedulizer.com for classes schedule. To utilize this feature use the command .school. However, at the moment it does not work. <i>This feature has been disabled for the time being.</i>
 
 <font size="+2">Security</font>
 
