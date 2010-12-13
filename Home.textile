@@ -1,8 +1,8 @@
-Welcome to the jenney wiki!
+Welcome to the jenni wiki!
 
-<a href="https://github.com/myano/jenney/wiki/How-to-create-a-phenny-module">Want to create a module of your own for phenny?</a>
+<a href="https://github.com/myano/jenni/wiki/How-to-create-a-phenny-module">Want to create a module of your own for phenny?</a>
 
-<a href="http://github.com/myano/jenney/wiki/Uno">jenney uno help</a>
+<a href="http://github.com/myano/jenni/wiki/Uno">jenni uno help</a>
 
 <font size="+2">Features</font>
 
