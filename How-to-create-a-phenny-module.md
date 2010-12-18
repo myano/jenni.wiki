@@ -1,12 +1,11 @@
-This file was created by Michael S. Yanovich from The Ohio State University Open
-Source Club <a href="https://github.com/myano/jenney/wiki/How-to-create-a-phenny-module">https://github.com/myano/jenni/wiki/How-to-create-a-phenny-module</a>
+This file was created by Michael S. Yanovich from The Ohio State University Open Source Club 
+<a href="https://github.com/myano/jenney/wiki/How-to-create-a-phenny-module">https://github.com/myano/jenni/wiki/How-to-create-a-phenny-module</a>
 
 Originally created 2010 February 24
 
 I) BASICS
 
-        Creating a phenny module is simple and fun! This document is laid out in
-        the following format; 
+        Creating a phenny module is simple and fun! This document is laid out in the following format; 
         I)      Basics
         II)     How To Get Started
         III)    Create A Module
