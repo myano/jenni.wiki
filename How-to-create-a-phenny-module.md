@@ -218,11 +218,12 @@ V) COMMANDS, RULES, AND PRIORITIES (OH MY!)
 
         Figure 5 - 4
 
-        You can use either JOIN, PART, NICK, and PRIVMSG. JOIN watches for join
+        You can use either JOIN, PART, NICK, QUIT, and PRIVMSG. JOIN watches for join
         commands from the IRC server. PART looks for people leaving a channel
         that phenny is currently in. NICK looks for people in the room that have
-        changed their nicks, and PRIVMSG is the default and it looks for any
-        message sent to the channel or to phenny.
+        changed their nicks, QUIT looks for anyone who has quit the network, and 
+        PRIVMSG is the default and it looks for any message sent to the channel 
+        or to phenny.
 
 VI) DOCUMENTING YOUR MODULE
 
@@ -237,7 +238,7 @@ VI) DOCUMENTING YOUR MODULE
 
                 """
                 quote.py - Phenny Quote Module
-                Copyright 2010, Michael Yanovich, opensource.osu.edu/~yanovich/
+                Copyright 2010, Michael Yanovich
                 Licensed under the Eiffel Forum License 2.
 
                 http://inamidst.com/phenny/
@@ -315,6 +316,17 @@ VII) BUILT-IN FUNCTIONS, CONSTANTS, AND VARIABLES
 
         This section is expected to grow with time.
 
+        NOTE: These only work inside a function that has the two variables,
+        'phenny', and 'input' passed to them. For example declare a function like:
+        def myfunction (phenny, input):
+        And inside that function you'll have access to all variables listed below.
+
+        You can access variables from the config file by doing the follow:
+        phenny.config.name_of_variable. Using this pattern if you want to
+        access the channels you connect to upon launch you can do
+        phenny.config.channels, and this will return a list of channels that
+        phenny connects to upon launching.
+
         phenny.nick
                 will return the string that represents the current nick of
                 phenny running, according to your configuration file.
@@ -327,21 +339,19 @@ VII) BUILT-IN FUNCTIONS, CONSTANTS, AND VARIABLES
                 join specified channel.
 
         input.admin
-                is a variable of the type of a list, that contains the nicks
-                mentioned in the user configuration file under "admin"
+                is a variable that is a boolean of whether or not the current nick
+                is in the admin list.
 
         input.group()
-                basically it takes everything after the command that was issued 
-                for the function and throws it into this variable. However, it 
-                really does a dump of the python function match.group. Type of
-                variable unknown.
+                This provides the text of the entire line that was caught by either
+                a command or rule for the function.
 
         input.nick
                 contains the nick of the person that sent a message that triggered
                 the function.
 
         input.sender
-                contains a string of what the channel a message was sent from
+                contains a string of what channel a message was sent from
                 this includes the # at the beginning of the channel name.
 
         f.rule = r'(.*)'
@@ -396,6 +406,9 @@ IIX) ADD GLOBAL VARIABLES
         That's pretty much it to creating global variables accessible in any
         module. Like I said above please do NOT attempt this if you need an 
         absolutely stable version of phenny and don't know what you are doing.
+
+        NOTE: Again to access these 'global' variables in phenny you need to pass
+        'input' to the function in order to use these. 
 
 IX) FURTHER READING
 
