@@ -429,3 +429,6 @@ X) AUTHOR'S COMMENTS
         If you have any comments or questions, please don't hesitate to ask!
 
         You can also reach Sean B. Palmer via his website: http://inamidst.com/
+
+        Also you can reach Sean B. Palmer in #sbp and I frequent several channels
+        including #sbp, #yano, and ##jenni-dev. 
