@@ -215,6 +215,7 @@ V) COMMANDS, RULES, AND PRIORITIES (OH MY!)
                 def message_join(phenny, input):
                         ...
                 message_join.event = 'JOIN'
+                message_join.rule = r'.*'
 
         Figure 5 - 4
 
@@ -224,6 +225,9 @@ V) COMMANDS, RULES, AND PRIORITIES (OH MY!)
         changed their nicks, QUIT looks for anyone who has quit the network, and 
         PRIVMSG is the default and it looks for any message sent to the channel 
         or to phenny.
+        NOTE: 
+        One thing to note here, you need to have a rule that matches anything, 
+        which is basically '.*' or the event will not match anything. 
 
 VI) DOCUMENTING YOUR MODULE
 
