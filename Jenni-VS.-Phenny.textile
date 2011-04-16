@@ -12,8 +12,8 @@ Extra Modules
     * .why - Randomly display a sentence that tries to explain 'why'. 
     * .xkcd - Randomly generates a valid URL for an xkcd item.
 
-## Major differences in code
+Major differences in code
 
-## Last Updates 
+Last Updates 
 Jenni:  Last Update April 11, 2011
 Phenny: Last Update March 10, 2011
