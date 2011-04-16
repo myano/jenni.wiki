@@ -1,4 +1,4 @@
-Jenni is a fork of <a href="https://github.com/sbp/phenny">Phenny]</a>
+Jenni is a fork of <a href="https://github.com/sbp/phenny">Phenny</a>
 
 <font size="+2">Extra Commands</font>
 
