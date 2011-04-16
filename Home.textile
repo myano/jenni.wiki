@@ -4,6 +4,8 @@ Welcome to the jenni wiki!
 
 <a href="http://github.com/myano/jenni/wiki/Uno">jenni uno help</a>
 
+<a href="https://github.com/myano/jenni/wiki/Jenni-VS.-Phenny"The Differences between Jenni And Phenny</a>
+
 <font size="+2">Features</font>
 
 These are the ones from the original project by Sean B. Palmer.
