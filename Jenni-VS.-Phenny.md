@@ -1,6 +1,6 @@
 Jenni is a fork of [Phenny](https://github.com/sbp/phenny) with extra modules.
 
-## Extra Modules
+Extra Modules
 
     * .uno - Start a game of uno. More commands and how to play included in the source.
     * .ask - Ask phenny a yes or no question, and she'll respond randomly with yes or no. Also if you give her a list of items separated by ' or ' she'll randomly choose one of them.
