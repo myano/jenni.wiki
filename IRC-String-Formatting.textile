@@ -26,6 +26,5 @@ The general formulae for colors are ^CN,M.
 Example:
 Red writing blue background would be
 jenni.reply("\x030402Example\x03")
-               ^C N M Example ^C
 
 <a href="https://github.com/myano/jenni/wiki/">Home</a>
