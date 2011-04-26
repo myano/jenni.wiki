@@ -1,0 +1,48 @@
+<font size="+2">Modules</font>
+
+All modules can be found in /jenni/modules/
+
+    * admin
+    * ai
+    * ask
+    * calc
+    * clock
+    * codepoints
+    * countdown
+    * dict
+    * etymology
+    * find
+    * freenode
+    * ham
+    * head
+    * info
+    * oblique
+    * osu
+    * ping
+    * quote
+    * rand
+    * reload
+    * resp
+    * roulette
+    * school
+    * scores
+    * search
+    * seen
+    * slap
+    * southpark
+    * startup
+    * tell
+    * translate
+    * unicode
+    * unobot
+    * unostats
+    * url
+    * validate
+    * version
+    * weather
+    * why
+    * wikipedia
+    * wiktionary
+    * xkcd
+
+<a href="https://github.com/myano/jenni/wiki/">Home</a>
