@@ -1,10 +1,12 @@
-Welcome to the jenni wiki!
+<font size="+3">Welcome to the jenni wiki!</font>
 
+<font size="+2">A Quick Introduction</font>
+An IRC bot written in python and originally created by Sean B. Palmer. Forked by Michael Yanovich of the Ohio State University Open Source Club.
+
+<font size="+2">Getting Started</font>
 <a href="https://github.com/myano/jenni/wiki/How-to-create-a-phenny-module">Want to create a module of your own for phenny?</a>
 
 <a href="http://github.com/myano/jenni/wiki/Uno">jenni uno help</a>
-
-<a href="https://github.com/myano/jenni/wiki/Jenni-VS.-Phenny">The Differences between Jenni And Phenny</a>
 
 <a href="https://github.com/myano/jenni/wiki/IRC-String-Formatting">IRC String Formatting</a>
 
