@@ -308,7 +308,7 @@ VI) DOCUMENTING YOUR MODULE
         specifics as they can get really confusing if you don't completely understand
         Python.
 
-                if __name__ == __main__:
+                if __name__ == "__main__":
                         print __doc__.strip()
 
         Figure 6-4
