@@ -43,6 +43,7 @@ Added by this project.
     * .q - Randomly displays a quote.
     * .why - Randomly display a sentence that tries to explain 'why'. 
     * .xkcd - Randomly generates a valid URL for an xkcd item.
+    * .blocks - Allow manipulation of the blocklist. (You can block people from using jenni on a nick and hostmask basis)
 
 <b>ai.py</b>, <b>resp.py</b>, <b>school.py</b>, and <b>twit.py</b>, are a bit more involved because they don't specifically have a "command" that triggers them. 
 
