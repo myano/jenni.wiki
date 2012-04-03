@@ -465,4 +465,4 @@ If you have any comments or questions, please don't hesitate to ask!
 You can also reach Sean B. Palmer via his website, `inamidst <http://inamidst.com/>`_.
 
 Also you can reach Sean B. Palmer in #sbp and I frequent several channels
-including #sbp and ##jenni. 
+including #sbp and #jenni. 
