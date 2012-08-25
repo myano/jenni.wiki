@@ -25,7 +25,7 @@ Creating a phenny module is simple and fun! This document is laid out in the fol
 1. How to Get Started
 ---------------------
 
-Before you can get started you need to have a fork of phenny on your comptuer. 
+Before you can get started you need to have a fork of phenny on your computer. 
 You can get phenny `here <https://github.com/sbp/phenny/>`_. You can also 
 obtain my fork (if you wish), `jenni <https://github.com/myano/jenni/>`_.
 
