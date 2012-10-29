@@ -15,3 +15,56 @@ The first line is the state in square brackets followed by a list of counties in
 Also the alerts are colour coded to make more severe weather stick out.·
 
 If you are using `WeeChat <http://weechat.org/>`_ you can set it up to highlight you when your county is `mentioned <https://gist.github.com/3533873>`_.
+
+The 50 channels are:
+
+* Alabama: ##weather-us-al
+* Alaska: ##weather-us-ak
+* Arizona: ##weather-us-az
+* Arkansas: ##weather-us-ar
+* California: ##weather-us-ca
+* Colorado: ##weather-us-co
+* Connecticut: ##weather-us-ct
+* Delaware: ##weather-us-de
+* Florida: ##weather-us-fl
+* Georgia: ##weather-us-ga
+* Hawaii: ##weather-us-hi
+* Idaho: ##weather-us-id
+* Illinois: ##weather-us-il
+* Indiana: ##weather-us-in
+* Iowa: ##weather-us-ia
+* Kansas: ##weather-us-ks
+* Kentucky: ##weather-us-ky
+* Louisiana: ##weather-us-la
+* Maine: ##weather-us-me
+* Maryland: ##weather-us-md
+* Massachusetts: ##weather-us-ma
+* Michigan: ##weather-us-mi
+* Minnesota: ##weather-us-mn
+* Mississippi: ##weather-us-ms
+* Missouri: ##weather-us-mo
+* Montana: ##weather-us-mt
+* Nebraska: ##weather-us-ne
+* Nevada: ##weather-us-nv
+* New Hampshire: ##weather-us-nh
+* New Jersey: ##weather-us-nj
+* New Mexico: ##weather-us-nm
+* New York: ##weather-us-ny
+* North Carolina: ##weather-us-nc
+* North Dakota: ##weather-us-nd
+* Ohio: ##weather-us-oh
+* Oklahoma: ##weather-us-ok
+* Oregon: ##weather-us-or
+* Pennsylvania: ##weather-us-pa
+* Rhode Island: ##weather-us-ri
+* South Carolina: ##weather-us-sc
+* South Dakota: ##weather-us-sd
+* Tennessee: ##weather-us-tn
+* Texas: ##weather-us-tx
+* Utah: ##weather-us-ut
+* Vermont: ##weather-us-vt
+* Virginia: ##weather-us-va
+* Washington: ##weather-us-wa
+* West Virginia: ##weather-us-wv
+* Wisconsin: ##weather-us-wi
+* Wyoming: ##weather-us-wy
