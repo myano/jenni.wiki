@@ -25,39 +25,40 @@ These are the ones from the original project by Sean B. Palmer.
     * .calc <query> - Return the Frink calc for <query>.
     * .gc <query> - Return the Googlecount for <query>.
     * .head <URI> - Perform an HTTP HEAD on URI.
-    * phenny: "<phrase>"? - Translate <phrase>
+    * jenni: "<phrase>"? - Translate <phrase>
     * tell <nick> <blargh> - I'll remind nick about blargh.
     * .seen <nick> - Reports when <nick> was last seen.
     * .t [ <timezone> ] - Returns the current time
     * .tock - Return the time from the USNO Master Clock.
     * .val <URI> - Validate <URI> using validator.w3.org.
     * .dict <word> - Returns the definition of <word>.
-    * .weather <ICAO> - Show the weather at airport with the code <ICAO>.
-    * .wik <term> - Except information about <term> from Wikipedia.
+    * .weather <ICAO> - Show the weather at airport with the code <ICAO> or <ZIP> code.
+    * .wiki <term> - Except information about <term> from Wikipedia.
 
 Added by this project.
     * .uno - Start a game of uno. More commands and how to play included in the source.
-    * .ask - Ask phenny a yes or no question, and she'll respond randomly with yes or no. Also if you give her a list of items separated by ' or ' she'll randomly choose one of them.
-    * s/misspelled word/correctly spelled word - Phenny will help say what you meant to say.
+    * .ask - Ask jenni a yes or no question, and she'll respond randomly with yes or no. Also if you give her a list of items separated by ' or ' she'll randomly choose one of them.
+    * s/misspelled word/correctly spelled word - Jenni will help say what you meant to say.
     * .addpoint <nick> - Give a point to a user. 
     * .rmpoint <nick> - Remove a point for a given user.
-    * .scores - Show the scores phenny currently has a record of.
+    * .scores - Show the scores jenni currently has a record of.
     * .q - Randomly displays a quote.
     * .why - Randomly display a sentence that tries to explain 'why'. 
     * .xkcd - Randomly generates a valid URL for an xkcd item.
     * <a href="https://github.com/myano/jenni/wiki/Blocks">.blocks</a> - Allow manipulation of the blocklist. (You can block people from using jenni on a nick and hostmask basis)
+    * .nws - Query NOAA for warnings, watches or advisories for a given ZIP code or county, state pair.
 
 <b>ai.py</b>, <b>resp.py</b>, <b>school.py</b>, and <b>twit.py</b>, are a bit more involved because they don't specifically have a "command" that triggers them. 
 
-<b>ai.py</b> - This is the "artificial intelligence module." This module tries to provide some interaction with phenny. If you want a bot that only responds when spoken to, you might want to disable this module or just delete it.
+<b>ai.py</b> - This is the "artificial intelligence module." This module tries to provide some interaction with jenni. If you want a bot that only responds when spoken to, you might want to disable this module or just delete it.
 
-<b>resp.py</b> - This is the "phenny response module." This module has the most annoying features that use to be included in ai.py. As above, if you want a bot that only responds when spoken to, you might want to disable this module or just delete it.
+<b>resp.py</b> - This is the "jenni response module." This module has the most annoying features that use to be included in ai.py. As above, if you want a bot that only responds when spoken to, you might want to disable this module or just delete it.
 
 <b>school.py</b> - This feature parses schedulizer.com for classes schedule. To utilize this feature use the command .school. However, at the moment it does not work. <i>This feature has been disabled for the time being.</i>
 
 <font size="+2">Security</font>
 
-If you give phenny OP status she can moderate the channel as far as giving people voice and op status. As of the current set up only the admin listed in phenny can give OP status to other people. These features were created by Alek Rollyson from the Open Source Club at The Ohio State University.
+If you give jenni OP status she can moderate the channel as far as giving people voice and op status. As of the current set up only the admin listed in jenni can give OP status to other people. These features were created by Alek Rollyson from the Open Source Club at The Ohio State University.
 
 * .voiceme - Gives the user + voice
 * .devoiceme - Removes voice for current user.
