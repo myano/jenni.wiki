@@ -10,6 +10,8 @@ An IRC bot written in python and originally created by Sean B. Palmer. Forked by
 
 <a href="https://github.com/myano/jenni/wiki/IRC-String-Formatting">IRC String Formatting.</a>
 
+<a href="https://github.com/myano/jenni/wiki/wxbot">Weather bot (wxbot)</a>
+
 <font size="+2">Features</font>
 
 These are the ones from the original project by Sean B. Palmer.
