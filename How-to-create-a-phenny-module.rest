@@ -239,12 +239,12 @@ function execute every time someone joins a channel.
 
 **Figure 5-4**
 
-You can use either JOIN, PART, NICK, QUIT, and PRIVMSG. JOIN watches for join
-commands from the IRC server. PART looks for people leaving a channel
+You can use either JOIN, PART, NICK, QUIT, INVITE and PRIVMSG. JOIN watches
+for join commands from the IRC server. PART looks for people leaving a channel
 that phenny is currently in. NICK looks for people in the room that have
-changed their nicks, QUIT looks for anyone who has quit the network, and 
-PRIVMSG is the default and it looks for any message sent to the channel 
-or to phenny.
+changed their nicks, QUIT looks for anyone who has quit the network, INVITE
+looks for invite requests to a channel and PRIVMSG is the default and it looks
+for any message sent to the channel or to phenny.
 
 *NOTE:*
 One thing to note here, you need to have a rule that matches anything, 
