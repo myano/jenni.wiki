@@ -28,20 +28,20 @@ These are the ones from the original project by [Sean B. Palmer](http://inamidst
 * jenni: "<phrase>"? - Translate <phrase>
 * tell <nick> <blargh> - I'll remind nick about blargh.
 * .seen <nick> - Reports when <nick> was last seen.
-* .t [ <timezone> ] - Returns the current time
+* .t <timezone> - Returns the current time
 * .tock - Return the time from the USNO Master Clock.
 * .val <URI> - Validate <URI> using validator.w3.org.
 * .w <word> - Returns the definition of <word>.
 * .weather <ICAO> - Show the weather at airport with the code <ICAO> or <ZIP> code.
-* .wiki <term> - Except information about <term> from Wikipedia. (.wik also works too!)
+* .wiki <term> - Return information about <term> from Wikipedia. (.wik also works too!)
 * .suggest <search query> - Provides "Google Suggest" of provided query.
 * .ddg <search query> - Provides the first link from a [DuckDuckGo](https://duckduckgo.com/) search. (.duck works too!)
 * .bing <search query> - Provides the first result from a Bing search.
 * .search <search query> - Provides the first result from Bing, DuckDuckgo, and Google.
-* .join <channel> - jenni will join the provided channel (admin only)
-* .msg <channel|nick> <message> - jenni will message a given channel or nick a given message (admin only)
-* .quit - jenni will disconnect from the network (owner only)
-* .me <channel|nick> <message> - jenni will do a /me to a given nick or channel (admin only)
+* .join <channel> - Join the provided channel. (admin only)
+* .msg <channel|nick> <message> - Message a given channel or nick a given message. (admin only)
+* .quit - Disconnect from the network. (owner only)
+* .me <channel|nick> <message> - Do a /me to a given nick or channel. (admin only)
 
 
 Added by this project.
