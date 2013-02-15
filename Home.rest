@@ -71,7 +71,7 @@ Added by this project.
 * .woot - displays the current item available on woot.com
 * .version - displays the current git information that jenni is using
 * .rand <num> <num> - randomly picks a number between the two points. One number can be provided and jenni will assume the other bound is 0.
-* .in <time> <message> - displays a message after the given time has elapsed. Thanks `sbp~ <https://github.com/sbp>`_
+* .in <time> <message> - displays a message after the given time has elapsed. Thanks `sbp! <https://github.com/sbp>`_
 * .tell or .to <person> <message> - relays a message to a person the next time they say something anywhere jenni is present.
 * .hi <term> - provides the Hindi Etymology for a given term. Thanks `Kays! <https://github.com/Kays>`_
 * .wotd - displays the current Word of the Day from http://wordsmith.org/words/today.html
