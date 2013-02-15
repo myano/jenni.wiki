@@ -67,7 +67,7 @@ Added by this project.
 * .quote <number> - displays a specific quote
 * .fw <ZIP> - displays results from thefuckingweather.com
 * .fw city, state - displays results from thefuckingweather.com
-* .imdb or .movie <film name> - displays information from IMDB about a given film. Thanks [Embolalia](https://github.com/Embolalia)!
+* .imdb or .movie <film name> - displays information from IMDB about a given film. Thanks `Embolalia! <https://github.com/Embolalia>`_
 * .woot - displays the current item available on woot.com
 * .version - displays the current git information that jenni is using
 * .rand <num> <num> - randomly picks a number between the two points. One number can be provided and jenni will assume the other bound is 0.
