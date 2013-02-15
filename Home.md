@@ -1,7 +1,7 @@
 # Welcome to the jenni wiki!
 
 ## A Quick Introduction
-An IRC bot written in python and originally created by Sean B. Palmer. Forked by Michael Yanovich of the Ohio State University Open Source Club.
+An IRC bot written in python and originally created by [Sean B. Palmer](http://inamidst.com/sbp/). Forked by [Michael Yanovich](https://yanovich.net/) of the [Ohio State University Open Source Club](https://opensource.osu.edu/).
 
 ### Getting Started
 [How to create a module of your own for jenni/Phenny](https://github.com/myano/jenni/wiki/How-to-create-a-phenny-module)
@@ -14,7 +14,7 @@ An IRC bot written in python and originally created by Sean B. Palmer. Forked by
 
 ## Features
 
-These are the ones from the original project by Sean B. Palmer.
+These are the ones from the original project by [Sean B. Palmer](http://inamidst.com/sbp/).
 
 * .beats - Returns the current internet time
 * .bytes <str> - Return the byte representation of <str>.
