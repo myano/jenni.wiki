@@ -31,9 +31,9 @@ These are the ones from the original project by Sean B. Palmer.
 * .t [ <timezone> ] - Returns the current time
 * .tock - Return the time from the USNO Master Clock.
 * .val <URI> - Validate <URI> using validator.w3.org.
-* .dict <word> - Returns the definition of <word>.
+* .w <word> - Returns the definition of <word>.
 * .weather <ICAO> - Show the weather at airport with the code <ICAO> or <ZIP> code.
-* .wiki <term> - Except information about <term> from Wikipedia.
+* .wiki <term> - Except information about <term> from Wikipedia. (.wik also works too!)
 
 Added by this project.
 * .uno - Start a game of uno. More commands and how to play included at the [Uno page](https://github.com/myano/jenni/wiki/Uno).
