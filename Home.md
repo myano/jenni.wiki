@@ -36,7 +36,7 @@ These are the ones from the original project by Sean B. Palmer.
 * .wiki <term> - Except information about <term> from Wikipedia.
 
 Added by this project.
-* .uno - Start a game of uno. More commands and how to play included in the source.
+* .uno - Start a game of uno. More commands and how to play included at the [Uno page](https://github.com/myano/jenni/wiki/Uno).
 * .ask - Ask jenni a yes or no question, and she'll respond randomly with yes or no. Also if you give her a list of items separated by ' or ' she'll randomly choose one of them.
 * s/misspelled word/correctly spelled word - jenni will help say what you meant to say.
 * .addpoint <nick> - Give a point to a user. 
