@@ -59,7 +59,7 @@ Added by this project.
 * .rand <num> <num> - randomly picks a number between the two points. One number can be provided and jenni will assume the other bound is 0.
 * .in <time> <message> - displays a message after the given time has elapsed. Thanks [sbp](https://github.com/sbp)!
 * .tell or .to <person> <message> - relays a message to a person the next time they say something anywhere jenni is present.
-* .hi <term> - provides the Hindi Etymology for a given term. Thanks [Kays](https://github.com/Kays)
+* .hi <term> - provides the Hindi Etymology for a given term. Thanks [Kays](https://github.com/Kays)!
 * .wotd - displays the current Word of the Day from http://wordsmith.org/words/today.html
 * .help <function_name> - displays help information if a function name is provided from the list returned by .commands
 * .cs <calllsign> - returns the name of a given call sign using QTH's website
