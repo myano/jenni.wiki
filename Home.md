@@ -34,6 +34,15 @@ These are the ones from the original project by [Sean B. Palmer](http://inamidst
 * .w <word> - Returns the definition of <word>.
 * .weather <ICAO> - Show the weather at airport with the code <ICAO> or <ZIP> code.
 * .wiki <term> - Except information about <term> from Wikipedia. (.wik also works too!)
+* .suggest <search query> - Provides "Google Suggest" of provided query.
+* .ddg <search query> - Provides the first link from a [DuckDuckGo](https://duckduckgo.com/) search. (.duck works too!)
+* .bing <search query> - Provides the first result from a Bing search.
+* .search <search query> - Provides the first result from Bing, DuckDuckgo, and Google.
+* .join <channel> - jenni will join the provided channel (admin only)
+* .msg <channel|nick> <message> - jenni will message a given channel or nick a given message (admin only)
+* .quit - jenni will disconnect from the network (owner only)
+* .me <channel|nick> <message> - jenni will do a /me to a given nick or channel (admin only)
+
 
 Added by this project.
 * .uno - Start a game of uno. More commands and how to play included at the [Uno page](https://github.com/myano/jenni/wiki/Uno).
@@ -69,6 +78,7 @@ Added by this project.
 * .tld <top level domain> - displays a description of information about a given Top Level Domain including whether it supports IDN, DNSSEC, and SLD.
 * .countdown <YYYY> <MM> <DD> - displays the time difference between now and a given date at 00:00Z
 * .twitter <UID> - displays a tweet provided a given UID. For example: ".twitter 302123537890693120" will return the tweet, "Warren Buffett and Brazilian investor to buy Heinz for $28 billion: http://on.cnn.com/UjzpNK" from this address, https://twitter.com/CNN/status/302123537890693120 Thanks [sbp](https://github.com/sbp)!
+* .write <command> - jenni will send a raw IRC command to the server (owner only) type literally type out "\x01" and it will be replaced as the unprintable character.
 
 
 **ai.py**, **resp.py**, **school.py**, and **twit.py**, are a bit more involved because they don't specifically have a "command" that triggers them. 
