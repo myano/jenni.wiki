@@ -4,9 +4,9 @@
 An IRC bot written in python and originally created by Sean B. Palmer. Forked by Michael Yanovich of the Ohio State University Open Source Club.
 
 <font size="+2">Getting Started</font>
-<a href="https://github.com/myano/jenni/wiki/How-to-create-a-phenny-module">How to create a module of your own for Jenni/Phenny.</a>
+<a href="https://github.com/myano/jenni/wiki/How-to-create-a-phenny-module">How to create a module of your own for jenni/Phenny.</a>
 
-<a href="http://github.com/myano/jenni/wiki/Uno">Jenni UNO help.</a>
+<a href="http://github.com/myano/jenni/wiki/Uno">jenni UNO help.</a>
 
 <a href="https://github.com/myano/jenni/wiki/IRC-String-Formatting">IRC String Formatting.</a>
 
@@ -38,7 +38,7 @@ These are the ones from the original project by Sean B. Palmer.
 Added by this project.
     * .uno - Start a game of uno. More commands and how to play included in the source.
     * .ask - Ask jenni a yes or no question, and she'll respond randomly with yes or no. Also if you give her a list of items separated by ' or ' she'll randomly choose one of them.
-    * s/misspelled word/correctly spelled word - Jenni will help say what you meant to say.
+    * s/misspelled word/correctly spelled word - jenni will help say what you meant to say.
     * .addpoint <nick> - Give a point to a user. 
     * .rmpoint <nick> - Remove a point for a given user.
     * .scores - Show the scores jenni currently has a record of.
