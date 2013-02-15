@@ -69,7 +69,7 @@ Added by this project.
 * .fw city, state - displays results from thefuckingweather.com
 * .imdb or .movie <film name> - displays information from IMDB about a given film. Thanks `Embolalia! <https://github.com/Embolalia>`_
 * .woot - displays the current item available on woot.com
-* .version - displays the current git information that jenni is using
+* .version - displays the current git information that jenni is using `Thanks silas! <https://github.com/silasb>`_
 * .rand <num> <num> - randomly picks a number between the two points. One number can be provided and jenni will assume the other bound is 0.
 * .in <time> <message> - displays a message after the given time has elapsed. Thanks `sbp! <https://github.com/sbp>`_
 * .tell or .to <person> <message> - relays a message to a person the next time they say something anywhere jenni is present.
