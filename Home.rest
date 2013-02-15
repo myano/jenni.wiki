@@ -59,7 +59,7 @@ Added by this project.
 * .q - Randomly displays a quote.
 * .why - Randomly display a sentence that tries to explain 'why'. 
 * .xkcd - Randomly generates a valid URL for an xkcd item.
-* <a href="https://github.com/myano/jenni/wiki/Blocks">.blocks</a> - Allow manipulation of the blocklist. (You can block people from using jenni on a nick and/or hostmask basis)
+* `.blocks <https://github.com/myano/jenni/wiki/Blocks>`_ - Allow manipulation of the blocklist. (You can block people from using jenni on a nick and/or hostmask basis)
 * .nws - Query NOAA for warnings, watches or advisories for a given ZIP code or county, state pair.
 * .addquote - Adds a quote to the internal quote database
 * .rmquote - Delete a quote from the internal quote database
