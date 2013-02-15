@@ -68,7 +68,7 @@ Added by this project.
 * .easter <year> - displays the date for Easter for a given year.
 * .tld <top level domain> - displays a description of information about a given Top Level Domain including whether it supports IDN, DNSSEC, and SLD.
 * .countdown <YYYY> <MM> <DD> - displays the time difference between now and a given date at 00:00Z
-* .twitter <UID> - displays a tweet provided a given UID. For example: ".twitter 302123537890693120" will return the tweet, "Warren Buffett and Brazilian investor to buy Heinz for $28 billion: http://on.cnn.com/UjzpNK" from this address, https://twitter.com/CNN/status/302123537890693120
+* .twitter <UID> - displays a tweet provided a given UID. For example: ".twitter 302123537890693120" will return the tweet, "Warren Buffett and Brazilian investor to buy Heinz for $28 billion: http://on.cnn.com/UjzpNK" from this address, https://twitter.com/CNN/status/302123537890693120 Thanks [sbp](https://github.com/sbp)!
 
 
 **ai.py**, **resp.py**, **school.py**, and **twit.py**, are a bit more involved because they don't specifically have a "command" that triggers them. 
