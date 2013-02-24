@@ -33,7 +33,7 @@ Regardless of which fork you have you can create modules for either or. I won't
 go through the instructions of installing phenny since those are already included 
 in both phenny packages.
 
-Also I'm assuming you now the complete basics about Phenny, (ie: what 
+Also I'm assuming you know the complete basics about Phenny, (ie: what 
 language she is written in; how to set her up; how to config her, etc.)
 
 2. Create A Module
