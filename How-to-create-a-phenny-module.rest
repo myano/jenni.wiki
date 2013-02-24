@@ -451,7 +451,7 @@ absolutely stable version of phenny and don't know what you are doing.
 
 If you are new to Python and have programming experience in some other
 language I would highly recommend the e-book Dive Into Python. It can be
-found for free at `Dive Into Python <http://diveintopython.org>`_.
+found for free at `Dive Into Python <http://www.diveintopython.net/toc/index.html>`_.
 
 Regardless if you know Python or are comfortable with Python you should
 still read up on Python. I am always learning new and fantastic things
