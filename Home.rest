@@ -3,7 +3,7 @@ Welcome to the jenni wiki!
 
 A Quick Introduction
 ====================
-An IRC bot written in python and originally created by `Sean B. Palmer <http://inamidst.com/sbp/>`_. Forked by `Michael Yanovich <https://yanovich.net/>`_ of the `Ohio State University Open Source Club <https://opensource.osu.edu/>`_.
+A python IRC bot maintained and developed by `Michael Yanovich <https://yanovich.net/>`_. This project was forked from and created by `Sean B. Palmer <http://inamidst.com/sbp/>`_.
 
 Getting Started
 ---------------
