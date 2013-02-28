@@ -3,7 +3,7 @@ Welcome to the jenni wiki!
 
 A Quick Introduction
 ====================
-jenni is a python IRC bot maintained and developed by `Michael Yanovich <https://yanovich.net/>`_. This project was forked from and created by `Sean B. Palmer <http://inamidst.com/sbp/>`_.
+jenni is a python IRC bot maintained and developed by `Michael Yanovich <https://yanovich.net/>`_. This project was created by `Sean B. Palmer <http://inamidst.com/sbp/>`_.
 
 Getting Started
 ---------------
