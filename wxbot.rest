@@ -69,7 +69,9 @@ The 50 channels are:
 * Wisconsin: ##weather-us-wi
 * Wyoming: ##weather-us-wy
 
+
 There also exists:
+
 * American Samoa, ##weather-us-as
 * Guam, ##weather-us-gu
 * Peurto Rico, ##weather-us-pr
