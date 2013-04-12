@@ -4,17 +4,17 @@ The main discussion channel that wxbot derived from is ##weather This is central
 
 The basic format of a message is:
 
-::
-
     [Alabama] Choctaw; Washington
     Severe Weather _Statement_ issued August 30 at 9:32AM CDT until August 30 at 9:30AM CDT by NWS. Certainty: Observed, Severity: Severe, Status: Actual, Urgency: Immediate
     ...THE TORNADO WARNING HAS BEEN ALLOWED TO EXPIRE FOR NORTHEASTERN GREENE...EASTERN WAYNE...NORTHWESTERN WASHINGTON AND SOUTHWESTERN CHOCTAW COUNTIES... AT 930 AM CDT...THE STORM THAT PROMPTED THE WARNING FOR NORTHEASTERN GREENE...EASTERN WAYNE...NORTHWESTERN WASHINGTON AND SOUTHWESTERN CHOCTAW COUNTIES HAS WEAKENED TO BELOW SEVERE LIMITS...THUS THE
 
-The first line is the state in square brackets followed by a list of counties in the affected region. If this line extends past 512 characters the remainder of the county list is pasted onto another line. On the second line is the name of the alert, in this case "Severe Weather Statement" along with when it was issued and when the alert is good until. The remained of the line includes the "certainty", "severity", "status", and "urgency" of the alert. The third line is the description of the alert that `NOAA <http://noaa.gov/>`_ has published to their `ATOM feed <https://en.wikipedia.org/wiki/ATOM_feed>`_. Unfortunately, they don't always post the entire description, but if the description is over 512 characters long it will be split on to multiple lines.
+The first line is the state in square brackets followed by a list of counties in the affected region. If this line extends past 512 characters the remainder of the county list is pasted onto another line. On the second line is the name of the alert, in this case "Severe Weather Statement" along with when it was issued and when the alert is good until. The remained of the line includes the "certainty", "severity", "status", and "urgency" of the alert. The third line is the description of the alert that [NOAA](http://noaa.gov/) has published to their [ATOM feed](https://en.wikipedia.org/wiki/ATOM_feed). Unfortunately, they don't always post the entire description, but if the description is over 512 characters long it will be split on to multiple lines.
 
 Also the alerts are colour coded to make more severe weather stick out.
 
-If you are using `WeeChat <http://weechat.org/>`_ you can set it up to highlight you when your county is `mentioned <https://gist.github.com/3533873>`_.
+If you are using [WeeChat](http://weechat.org/) you can set it up to highlight you when your county is [mentioned](https://gist.github.com/3533873).
+
+If you join a channel and you don't see activity, don't worry. This is normal. wxbot only speaks in the state-specific channels when **NEW** alerts are posted. The bot is set to check for new updates every 60 seconds.
 
 The 50 channels are:
 
