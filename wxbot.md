@@ -1,6 +1,6 @@
-You can join any channel for any of the 50 USA states. The format of the channel name is ##weather-us-XX where XX is replaced with the two character abbreviation for a given state. For example, Alabama is ##weather-us-al
+On the freenode network you can can join any channel for any of the 50 USA states. The format of the channel name is ##weather-us-XX where XX is replaced with the two character abbreviation for a given state. For example, Alabama is ##weather-us-al
 
-The main discussion channel that wxbot derived from is ##weather This is central channel for weather related discussion. The state specific channels are meant to be free from chatter so that wxbot's alerts are seen.
+The main discussion channel that wxbot derived from is ##weather This is the central channel for weather related discussion. The state specific channels are meant to be free from chatter so that wxbot's alerts are seen, hence why the channels are **+m**.
 
 The basic format of a message is:
 
