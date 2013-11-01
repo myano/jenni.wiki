@@ -56,3 +56,6 @@ You will receive your cards via a NOTICE, which is private. Only you can see you
 To be the first person to discard all of their cards.
 
 **Reference**: http://www.wonkavator.com/uno/unorules.html
+
+## Help?
+Have a question about the bot, how to use the bot, or anything else? You can try one of multiple ways to contact us [here](https://github.com/myano/jenni/wiki/Need-help%3F).
