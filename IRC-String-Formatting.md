@@ -1,6 +1,6 @@
 Most IRC clients will accept [Caret Notation](https://en.wikipedia.org/wiki/Caret_notation) for formatting IRC text.
 
-# Colors
+## Colors
 
 The general formulae for colors are ^CN,M. 
 ^C is \x03, N will be the text (foreground) color, M a background color. A background color is not always included. If no background color is set the recieving client uses a default background color (white). Additionally you can use color 99 to indicate a transparent color.
