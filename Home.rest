@@ -107,4 +107,4 @@ If you give jenni OP status she can moderate the channel as far as giving people
 
 Troubleshooting? / Need help?
 -----------------------------
-* `Troubleshooting? / Need help? <https://github.com/myano/jenni/wiki/Need-help%3F>`_.
+* `Troubleshooting? / Need help? <https://github.com/myano/jenni/wiki/Need-help%3F>`_
