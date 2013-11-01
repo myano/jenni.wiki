@@ -1,11 +1,11 @@
-Most IRC clients will accept <a href="http://en.wikipedia.org/wiki/Caret_notation">Caret Notation</a> for formatting IRC text.
+Most IRC clients will accept [Caret Notation](https://en.wikipedia.org/wiki/Caret_notation) for formatting IRC text.
 
-<font size="+2">Colors </font>
+# Colors
 
 The general formulae for colors are ^CN,M. 
 ^C is \x03, N will be the text (foreground) color, M a background color. A background color is not always included. If no background color is set the recieving client uses a default background color (white). Additionally you can use color 99 to indicate a transparent color.
 
-<font size="+1">color codes</font>
+## Color Codes
 00 white
 01 black
 02 blue (navy)
@@ -27,4 +27,5 @@ Example:
 Red writing blue background would be
 jenni.reply("\x030402Example\x03")
 
-<a href="https://github.com/myano/jenni/wiki/">Home</a>
+## Help?
+[Contact us here.](https://github.com/myano/jenni/wiki/Need-help%3F)
