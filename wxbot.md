@@ -77,3 +77,6 @@ There also exists:
 * Peurto Rico, ##weather-us-pr
 * Washington, D.C., ##weather-us-dc
 * US Virgin Islands, ##weather-us-vi
+
+# Help?
+You can join **##weather** on freenode to inquire about help with wxbot.
