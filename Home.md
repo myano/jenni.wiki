@@ -51,7 +51,9 @@ Added by this project.
 * .addpoint \<nick\> - Give a point to a user. 
 * .rmpoint \<nick\> - Remove a point for a given user.
 * .scores - Show the scores jenni currently has a record of.
-* .q - Randomly displays a quote.
+* .quote - Randomly displays a quote.
+* .addquote \<text here\> - adds a quote to the quote database
+* .rmquote \<number\> - removes the given quote number from the database (admins only)
 * .why - Randomly display a sentence that tries to explain 'why'. 
 * .xkcd - Randomly generates a valid URL for an xkcd item.
 * [.blocks](https://github.com/myano/jenni/wiki/Blocks) - Allow manipulation of the blocklist. (You can block people from using jenni on a nick and/or hostmask basis)
