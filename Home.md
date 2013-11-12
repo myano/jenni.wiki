@@ -1,6 +1,6 @@
 # Welcome to the jenni wiki!
 
-# A Quick Introduction
+## A Quick Introduction
 jenni is a python IRC bot maintained and developed by [Michael Yanovich](https://yanovich.net/). This project was created by [Sean B. Palmer](http://inamidst.com/sbp/).
 
 ## Getting Started
