@@ -4,7 +4,7 @@ Most IRC clients will accept [Caret Notation](https://en.wikipedia.org/wiki/Care
 
 The general formula for colors are ^CN,M.
 
-^C is \x03, N will be the text (foreground) color, M a background color. A background color is not always included. If no background color is set the receiving client uses a default background color (white). Additionally you can use color 99 to indicate a transparent color.
+^C is \x03, N will be the text (foreground) color, M a background color. A background color is not always included. If no background color is set the receiving client uses a default background color (white). Additionally you can use color 99 to indicate the default color.
 
 ## Color Codes
 * 00 white
@@ -32,10 +32,10 @@ Red writing on a blue background would be:
 
 ## Other Formatting
 * \x02 -- bold
-* \x03 -- coloured text
+* \x03 -- colored text
 * \x1D -- italic text
 * \x0F -- reset all formatting
-* \x16 -- reverse colour
+* \x16 -- reverse color
 * \x1F -- underlined text
 
 ## Help?
