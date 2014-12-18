@@ -27,14 +27,14 @@ The general formula for colors are ^CN,M.
 Example:
 Red writing on a blue background would be:
 
-    jenni.reply("\x030402Example\x03")
+    jenni.reply("\x0304,02Example\x03")
 
 
 ## Other Formatting
 * \x02 -- bold
 * \x03 -- coloured text
 * \x1D -- italic text
-* \x0F -- colour reset
+* \x0F -- reset all formatting
 * \x16 -- reverse colour
 * \x1F -- underlined text
 
