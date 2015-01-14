@@ -103,7 +103,3 @@ If you give jenni OP status she can moderate the channel as far as giving people
 * .voice \<user\> - Gives "user" voice (only used for admin).
 * .opme - Gives OP status to who requests it. (only works for admin).
 * .op \<user\> - Gives OP status to "user". (only works for admin).
-
-Troubleshooting? / Need help?
------------------------------
-* [Troubleshooting? / Need help?](https://github.com/myano/jenni/wiki/Need-help%3F)
