@@ -81,6 +81,8 @@ Added by this project.
 * .countdown \<YYYY\> \<MM\> \<DD\> - displays the time difference between now and a given date at 00:00Z
 * .twitter \<UID\> - displays a tweet provided a given UID. For example: ".twitter 302123537890693120" will return the tweet, "Warren Buffett and Brazilian investor to buy Heinz for $28 billion: http://on.cnn.com/UjzpNK" from this address, https://twitter.com/CNN/status/302123537890693120 Thanks [sbp!](https://github.com/sbp)
 * .write \<command\> - jenni will send a raw IRC command to the server (owner only) type literally type out "\x01" and it will be replaced as the unprintable character.
+* .rss-admin \<add|del\> \<##channel_name\> \<Site_Name\> \<URL\> - this will add or delete a new RSS feed to be associated with the provided channel. When deleting you can specify just the (channel name and the site_name) or you can delete all feeds in a given channel by just specifying the channel name, (.rss-admin del ##channel).
+* .rss \<start|stop\> - this will start or stop the RSS feeder reader.
 
 
 **ai.py**, **resp.py**, **school.py**, and **twit.py**, are a bit more involved because they don't specifically have a "command" that triggers them. 
