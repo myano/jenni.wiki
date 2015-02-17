@@ -14,6 +14,8 @@ jenni is a python IRC bot maintained and developed by [Michael Yanovich](https:/
 
 ## Commands by module
 
+Unless otherwise specified commands begin with a period ('.'). Some commands must be invoked by talking directly to jenni (e.g., 'jenni: reload \<module\>'), while others simply listen to all input (e.g., listening to the conversation for URLs).
+
 adminchannel.py
 * ban \<banmask\>
 * deop \<channel\> \<user\> - If user isn't provided the caller will be assumed.
@@ -22,7 +24,7 @@ adminchannel.py
 * kickban, kb \<channel\> \<nick\> \<mask\> \<reason\>
 * op \<channel\> \<user\> - If user isn't provided the caller will be assumed.
 * quiet \<quietmask\>
-* topic \<topic\>
+* topic <\topic\>
 * unban \<banmask\>
 * unquiet \<quietmask\>
 * voice \<channel\> \<user\> - If user isn't provided the caller will be assumed.
@@ -30,7 +32,7 @@ adminchannel.py
 admin.py
 * blocks \<add|del\> \<hostmask\> - Block a hostmask from issuing commands to jenni.
 * join \<channel\> - Join the provided channel. (admin only)
-* part \<channel\> - Leave the provided channel. (admin only)
+* part <\channel\> - Leave the provided channel. (admin only)
 * quit - Disconnect from the network. (owner only)
 * write \<command\> - jenni will send a raw IRC command to the server (owner only) type literally type out "\x01" and it will be replaced as the unprintable character.
 
@@ -78,10 +80,10 @@ dinner.py
 * fucking_dinner, fd, wtfsimfd - Provides an explitive laced suggestion for what to eat, with recipe.
 
 etymology.py
+* ety \<word\> - Find etymology for a given word from etymonline.com.
 
 find.py
-
-freenode.py
+* s/\<find\>/\<replace\> - Not a command, jenni will listen for phrases beginning with s/ and perform basic find-replace functionality. Note that this is not PRE compliant.
 
 github_stats.py
 * gh_contribs, github_contribs \<project\> - List the number of and top five contributors to a Github project (with number of contributions).
@@ -126,6 +128,7 @@ man.py
 * man, manual \<binary\> - Yields the man page (from man.he.net) as a private message to the requester.
 
 motivate.py
+* !m \<nick\> - Motivate a user.
 
 movie.py
 * movie, imdb, show, tv \<film name\> - Displays information from IMDB about a given film. Thanks [Embolalia!](https://github.com/Embolalia).
@@ -159,6 +162,7 @@ rand.py
 * rand \<num\> \<num\> - Randomly picks a number between the two points. One number can be provided and jenni will assume the other bound is 0.
 
 reload.py
+* reload \<module\>: Ask jenni to reload a module. (admin only)
 
 remind.py
 * at \<time\> \<message\> - Displays a message at a given time. 
@@ -171,8 +175,6 @@ roulette.py
 rss.py
 * rss-admin \<add|del\> \<##channel_name\> \<Site_Name\> \<URL\> - this will add or delete a new RSS feed to be associated with the provided channel. When deleting you can specify just the (channel name and the site_name) or you can delete all feeds in a given channel by just specifying the channel name, (.rss-admin del ##channel).
 * startrss, rss \<start|stop\> - this will start or stop the RSS feeder reader.
-
-sasl.py
 
 scores.py
 * addpoint \<nick\> - Give a point to a user.
@@ -191,16 +193,13 @@ search.py
 * suggest \<search query\> - Provides "Google Suggest" of provided query.
 
 seen.py
+* seen \<nick\> - Jenni will report when the user was last seen.
 
 slap.py
 * slap, slaps \<nick\> - Slap a given user.
 
 southpark.py
 * southpark \<cleartimes|clearnewep\> - If no arguments given it will get the new episode date for Southpark.
-
-spotify.py
-
-startup.py
 
 tell.py
 * tell, to \<person\> \<message\> - relays a message to a person the next time they say something anywhere jenni is present.
@@ -256,8 +255,10 @@ url.py
 * puny, idn, idna \<text\> - Convert the given text to xn-- code for URLs.
 * title \<url\> - Show the title for a given URL.
 * unbitly, untiny, longurl, st, short \<url\> - Get the final URL from a short URL.
+* \<url\> - jenni will find the final title for any URL put in chat.
 
 validate.py
+* val \<url\> - Say whether a given URL is valid according to the W3C markup validator.
 
 version.py
 * version - Displays the current git information that jenni is using [Thanks silas!](https://github.com/silasb).
@@ -270,6 +271,7 @@ weather.py
 * windchill, wc \<temp\> \<wind speed\> - Shows the windchill in Fahrenheit.
 * wxi-ft, wx-ft, weather-ft, weather, wx \<location\> - Gets the weather for the given location from forecast.io.
 * wx-wg, weather-wg \<location\> - Get the full list of weather conditions from wunderground.com.
+* weather-noaa, wx-noaa \<ICAO\> - Shows the weather at the airport with the given code.
 
 why.py
 * why, tubbs - Randomly display a sentence that tries to explain 'why'.
