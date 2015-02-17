@@ -142,7 +142,6 @@ nws.py
 
 oblique.py
 * o \<servicename\> \<arg1 arg2 ...\> - Call a webservice with the given arguments.
-* snippet \<search term\> - Use Google APIs to return search results with their snippets.
 
 oed.py
 * oed \<word\> - Search the Oxford English Dictionary for the defintion of word.
