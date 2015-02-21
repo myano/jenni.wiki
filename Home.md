@@ -88,7 +88,9 @@ find.py
 github_stats.py
 * gh_contribs, github_contribs \<project\> - List the number of and top five contributors to a Github project (with number of contributions).
 * gh_prs, github_prs \<project\> - List the number of and latest five pull requests.
-* gh_search, github_search \<query\> - Search Github for the top 5 results for a given query.
+* gh_search, github_search, gh_s \<query\> - Search Github for the top 5 repository results for a given query.
+* gh_user_search, github_user_search, gh_usr_s \<query\> - Search github for the top 5 user results for a given query.
+* gh_user_info, github_user_info, gh_usr, gh_user, gh_u \<user\> - Print available user info
 
 ham.py
 * cs \<callsign\> - Returns the name of a given call sign using QTH's website.
