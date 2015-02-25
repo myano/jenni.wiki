@@ -85,6 +85,9 @@ etymology.py
 find.py
 * s/\<find\>/\<replace\> - Not a command, jenni will listen for phrases beginning with s/ and perform basic find-replace functionality. Note that this is not PRE compliant.
 
+food.py
+* .food \<location\> - Find food in your area using the Yelp API.
+
 github_stats.py
 * gh_contribs, github_contribs \<project\> - List the number of and top five contributors to a Github project (with number of contributions).
 * gh_prs, github_prs \<project\> - List the number of and latest five pull requests.
