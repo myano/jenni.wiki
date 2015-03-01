@@ -238,7 +238,7 @@ unobot.py
 * leave
 * pass, pa
 * pce
-* .pce-clear
+* pce-clear
 * pce-off
 * pce-on
 * ping
