@@ -205,6 +205,10 @@ slap.py
 southpark.py
 * southpark \<cleartimes|clearnewep\> - If no arguments given it will get the new episode date for Southpark.
 
+strawpoll.py
+* sp, straw, strawpoll --title="Title" [--multi] [--permissive] "Option 1" "Option 2" ["Option 3" ...] - Allows for up to 30 options, returning the strawpoll
+* rsp, restraw, resendstrawpoll - Resends the last poll for the current channel
+
 tell.py
 * tell, to \<person\> \<message\> - relays a message to a person the next time they say something anywhere jenni is present.
 
