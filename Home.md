@@ -30,7 +30,7 @@ adminchannel.py
 * voice \<channel\> \<user\> - If user isn't provided the caller will be assumed.
 
 admin.py
-* blocks \<add|del\> \<hostmask\> - Block a hostmask from issuing commands to jenni.
+* blocks \<add|del|list\> \<nick|hostmask\> \<nick|hostmask\> - Block a nick or hostmask from issuing commands to jenni. Note that you must specify nick or hostmask, e.g., *.blocks add nick badguy*
 * join \<channel\> - Join the provided channel. (admin only)
 * part \<channel\> - Leave the provided channel. (admin only)
 * quit - Disconnect from the network. (owner only)
