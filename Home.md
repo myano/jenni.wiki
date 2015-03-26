@@ -31,7 +31,7 @@ adminchannel.py
 
 admin.py
 * blocks \<add|del|list\> \<nick|hostmask\> \<nick|hostmask\> - Block a nick or hostmask from issuing commands to jenni. Note that you must specify nick or hostmask, e.g., *.blocks add nick badguy*
-* join \<channel\> - Join the provided channel. (admin only)
+* join \<channel\> - Join the provided channel. (owner only)
 * part \<channel\> - Leave the provided channel. (admin only)
 * quit - Disconnect from the network. (owner only)
 * write \<command\> - jenni will send a raw IRC command to the server (owner only) type literally type out "\x01" and it will be replaced as the unprintable character.
