@@ -301,8 +301,8 @@ xkcd.py
 * xkcd - Randomly generates a valid URL for an xkcd item.
 
 youtube.py
-* ytlast, ytnew, ytlatest \<user\> - Get the latest from a user's YouTube feed.
-* yt, youtube \<video title\> - Get stats on a given video from YouTube.
+* yt_search \<search_term\> - Get the top videos by relevance
+* yt_info \<uid\> - Get video info by UID
 
 ## Other modules
 
