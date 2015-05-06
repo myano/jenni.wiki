@@ -301,8 +301,8 @@ xkcd.py
 * xkcd - Randomly generates a valid URL for an xkcd item.
 
 youtube.py
-* yt_search \<search_term\> - Get the top videos by relevance
-* yt_info \<uid\> - Get video info by UID
+* yt_search, youtube_search \<search_term\> - Get the top videos by relevance
+* yt_info, youtube_info \<uid\> - Get video info by UID
 
 ## Other modules
 
