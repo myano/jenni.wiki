@@ -87,5 +87,5 @@ Broken services will be added here, and eventually removed!
 Working services return one line in text/plain.
 
 pre.
- * foursquare http://anymaps.appspot.com/fsvenueshort?id=${args}
- * sah http://scriptagainsthumanity.appspot.com/plaintext
+ * foursquare https://anymaps.appspot.com/fsvenueshort?id=${args}
+ * sah https://scriptagainsthumanity.appspot.com/plaintext
