@@ -1,0 +1,1 @@
+https://github.com/myano/jenni/wiki/How-to-create-a-phenny-module
