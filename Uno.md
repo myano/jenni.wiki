@@ -23,7 +23,7 @@ When a player is out of cards, he gets points for cards left in the opponent's h
 
 ## Syntax
 * `.uno` - to start a game
-* `join` - to join a game
+* `.join` - to join a game
 * `.play <first letter of the colour> <face value of the card>` - plays a card (note: .p can be used instead of .play)
 * `.draw` or `.d` - draws a card
 * `.pass` or `.pa` - passes
