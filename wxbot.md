@@ -78,5 +78,8 @@ There also exists:
 * Washington, D.C., ##weather-us-dc
 * US Virgin Islands, ##weather-us-vi
 
+## Contribute
+We are looking to alert users in the European Union and the United Kingdom, if you have any suggestions on this please contact us in #jenni on freenode.
+
 # Help?
 You can join **##weather** on freenode to inquire about help with wxbot.
