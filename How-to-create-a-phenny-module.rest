@@ -2,7 +2,7 @@
 How To Create a Phenny Module
 =============================
 
-This file was created by Michael Yanovich from `The Ohio State University Open Source Club <https://opensource.osu.edu/>`_.
+This file was created by yano from `The Ohio State University Open Source Club <https://opensource.osu.edu/>`_.
 
 Originally created 2010/02/24
 
@@ -159,7 +159,7 @@ First off the first 7 lines of your document should be used to create a descript
 
     """
     quote.py - Phenny Quote Module
-    Copyright 2010, Michael Yanovich
+    Copyright 2010, https://yanovich.net/
     Licensed under the Eiffel Forum License 2.
 
     http://inamidst.com/phenny/
