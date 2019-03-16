@@ -1,7 +1,7 @@
 # Welcome to the jenni wiki!
 
 ## A Quick Introduction
-jenni is a python IRC bot maintained and developed by [Michael Yanovich](https://yanovich.net/). This project was created by [Sean B. Palmer](http://inamidst.com/sbp/).
+jenni is a python IRC bot maintained and developed by [yano](https://yanovich.net/). This project was created by [Sean B. Palmer](http://inamidst.com/sbp/).
 
 ## Getting Started
 [How to create a module of your own for jenni/Phenny](https://github.com/myano/jenni/wiki/How-to-create-a-phenny-module)
@@ -57,8 +57,10 @@ calc.py
 * wa, wolfram \<query\> - Query WolframAlpha.
 
 chat.py
+* removed
 
 cleverbot.py
+* removed
 
 clock.py
 * beats - Returns the current internet time
