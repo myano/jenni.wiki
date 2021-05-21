@@ -1,4 +1,4 @@
-**UPDATE**: `wxbot` now lives on Libera.Chat
+**UPDATE**: `wxbot` now lives on Libera.Chat instead of freenode
 
 
 On the Libera.Chat network you can can join any channel for any of the 50 USA states. The format of the channel name is ##weather-us-XX where XX is replaced with the two character abbreviation for a given state. For example, Alabama is ##weather-us-al
