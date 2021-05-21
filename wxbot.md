@@ -1,4 +1,7 @@
-On the freenode network you can can join any channel for any of the 50 USA states. The format of the channel name is ##weather-us-XX where XX is replaced with the two character abbreviation for a given state. For example, Alabama is ##weather-us-al
+**UPDATE**: `wxbot` now lives on Libera.Chat
+
+
+On the Libera.Chat network you can can join any channel for any of the 50 USA states. The format of the channel name is ##weather-us-XX where XX is replaced with the two character abbreviation for a given state. For example, Alabama is ##weather-us-al
 
 The main discussion channel that wxbot derived from is ##weather This is the central channel for weather related discussion. The state specific channels are meant to be free from chatter so that wxbot's alerts are seen, hence why the channels are **+m**.
 
@@ -79,7 +82,7 @@ There also exists:
 * US Virgin Islands, ##weather-us-vi
 
 ## Contribute
-We are looking to alert users in the European Union and the United Kingdom, if you have any suggestions on this please contact us in #jenni on freenode.
+We are looking to alert users in the European Union and the United Kingdom, if you have any suggestions on this please contact us in #jenni on Libera.Chat.
 
 # Help?
-You can join **##weather** on freenode to inquire about help with wxbot.
+You can join **##weather** on Libera.Chat to inquire about help with wxbot.
