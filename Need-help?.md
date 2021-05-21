@@ -2,7 +2,7 @@
 Are you having trouble with jenni? Are your confused about something? Or just not sure how to use jenni? These are a few ways you can find help about jenni.
 
 # IRC Channels
-These channels can be found on [freenode](https://freenode.net/).
+These channels can be found on [Libera.Chat](https://libera.chat/).
 * **#jenni** -- This channel is used for reporting bugs / issues and for asking any question you may have about jenni.
 * **#jenni-playground** -- This is a public playground channel for jenni. If you want to play with specific features instead of spamming a channel you found jenni in, this is the place to do it. Rate limits are still in effect here.
 
