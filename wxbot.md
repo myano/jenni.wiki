@@ -77,7 +77,7 @@ There also exists:
 
 * American Samoa, ##weather-us-as
 * Guam, ##weather-us-gu
-* Peurto Rico, ##weather-us-pr
+* Puerto Rico, ##weather-us-pr
 * Washington, D.C., ##weather-us-dc
 * US Virgin Islands, ##weather-us-vi
 
